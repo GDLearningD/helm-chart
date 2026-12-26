@@ -1,0 +1,13 @@
+apiVersion: v1
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: 1.27.0
+    created: "2026-12-26T17:20:05.379712+01:00"
+    description: A Helm chart for Kubernetes
+    digest: 6ca2e57fd5c4956e16fc38a65e488d6ee37503d0f3bc94ee5dcf0f6945c02c6a
+    name: nginx
+    urls:
+    - nginx-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-26T17:20:05.372467+01:00"
